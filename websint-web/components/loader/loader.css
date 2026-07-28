@@ -1,0 +1,82 @@
+/* ==========================================
+   LOADER
+========================================== */
+
+#loader {
+  position: fixed;
+
+  inset: 0;
+
+  background: #08101f;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  z-index: 999999;
+
+  transition: 0.5s;
+}
+
+#loader.hide {
+  opacity: 0;
+
+  visibility: hidden;
+}
+
+.loader-content {
+  text-align: center;
+}
+
+.loader-logo {
+  width: 140px;
+
+  margin-bottom: 30px;
+
+  animation: logoFloat 2s infinite ease-in-out;
+}
+
+.loader-spinner {
+  width: 60px;
+
+  height: 60px;
+
+  margin: auto;
+
+  border: 5px solid rgba(255, 255, 255, 0.15);
+
+  border-top: 5px solid #3b82f6;
+
+  border-radius: 50%;
+
+  animation: spin 1s linear infinite;
+}
+
+.loader-content p {
+  margin-top: 25px;
+
+  color: white;
+
+  font-size: 17px;
+
+  letter-spacing: 1px;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes logoFloat {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-8px);
+  }
+}
