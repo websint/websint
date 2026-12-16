@@ -1,0 +1,2 @@
+import {ArrowUpRight} from "lucide-react";
+export default function Footer(){return <footer className="border-t border-white/5 py-8"><div className="section-shell flex flex-col justify-between gap-4 text-xs text-gray-500 sm:flex-row sm:items-center"><a href="#home" className="font-display text-lg font-bold text-white">WEB<span className="accent">SINT</span>.</a><p>© {new Date().getFullYear()} Sandeep Kumar. Built with care.</p><a href="#home" className="inline-flex items-center gap-2 hover:text-[#b5f36a]">BACK TO TOP <ArrowUpRight size={13}/></a></div></footer>}

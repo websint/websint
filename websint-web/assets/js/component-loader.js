@@ -4,11 +4,6 @@
 
 const components = [
   {
-    id: "topbar",
-    file: "components/topbar/topbar.html",
-  },
-
-  {
     id: "navbar",
     file: "components/navbar/navbar.html",
   },
@@ -41,16 +36,6 @@ const components = [
   {
     id: "portfolio",
     file: "components/portfolio/portfolio.html",
-  },
-
-  {
-    id: "testimonials",
-    file: "components/testimonials/testimonials.html",
-  },
-
-  {
-    id: "gallery",
-    file: "components/gallery/gallery.html",
   },
 
   {
