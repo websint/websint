@@ -30,3 +30,4 @@
 .portfolio-note { margin-top:24px;text-align:center;color:var(--text-gray);font-size:.82rem; }
 @media(max-width:1000px){.portfolio-grid{grid-template-columns:repeat(2,minmax(0,1fr));}}
 @media(max-width:650px){.portfolio-grid{grid-template-columns:1fr}.project-art{height:200px}.project-content{padding:20px}.portfolio{padding-block:70px;}}
+.ecommerce-art{background:radial-gradient(circle at 25% 75%,rgba(77,224,193,.18),transparent 35%),linear-gradient(135deg,#173b3b,#171b27 70%);color:#8ce5d1}
