@@ -1,149 +1,72 @@
 @import url("variable.css");
 @import url("reset.css");
 
+html { scroll-behavior: smooth; scroll-padding-top: 100px; }
 body {
-  font-family: "Poppins", sans-serif;
-
+  font-family: "DM Sans", sans-serif;
   background: var(--bg);
-
   color: var(--text);
-
-  line-height: 1.6;
-
+  line-height: 1.7;
   transition: var(--transition);
+  overflow-x: hidden;
 }
-
-/* Container */
-
-.container {
-  width: min(95%, var(--container));
-
-  margin: auto;
+h1,h2,h3,h4,.logo { font-family: "Space Grotesk", sans-serif; letter-spacing: -.035em; }
+a { color: inherit; text-decoration: none; }
+button,input,textarea { font: inherit; }
+.container { width: min(92%, var(--container)); margin-inline: auto; }
+section { padding: var(--section-padding) 0; position: relative; }
+.section-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: var(--accent);
+  font-size: .76rem;
+  font-weight: 700;
+  letter-spacing: .16em;
+  text-transform: uppercase;
 }
-
-/* Section */
-
-section {
-  padding: var(--section-padding) 0;
+.section-title {
+  color: var(--text);
+  font-size: clamp(2rem, 4.5vw, 3.35rem);
+  line-height: 1.12;
+  margin: 14px 0 18px;
 }
-
-/* Heading */
-
-.about-heading .section-title {
-  max-width: 850px;
-  margin: 0 auto;
-}
-.section-subtitle {
-  color: var(--text-light);
-
-  max-width: 700px;
-
-  margin: auto;
-}
-
-/* Button */
-
+.section-subtitle { color: var(--text-light); max-width: 680px; margin: 0 auto; }
 .btn {
   display: inline-flex;
-
   align-items: center;
-
   justify-content: center;
-
-  padding: 14px 30px;
-
-  background: var(--primary);
-
-  color: white;
-
-  border-radius: var(--radius);
-
+  gap: 10px;
+  padding: 14px 24px;
+  color: #fff;
+  background: linear-gradient(135deg,var(--primary),var(--primary-dark));
+  border: 1px solid rgba(255,255,255,.08);
+  border-radius: 13px;
+  font-weight: 700;
+  box-shadow: 5px 5px 12px rgba(0,0,0,.3), -3px -3px 10px rgba(255,255,255,.035);
   transition: var(--transition);
-
-  font-weight: 600;
-
-  box-shadow: var(--shadow-sm);
 }
-
-.btn:hover {
-  background: var(--primary-dark);
-
-  transform: translateY(-4px);
-}
-
-/* Card */
-
-.card {
+.btn:hover { transform: translateY(-3px); box-shadow: 0 12px 28px rgba(139,124,255,.22); }
+.card,.service-card,.tech-box,.feature-card,.contact-card,.info-card {
   background: var(--bg-light);
-
-  border-radius: var(--radius);
-
-  box-shadow: var(--shadow-sm);
-
   border: 1px solid var(--border);
-
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
   transition: var(--transition);
 }
-
-.card:hover {
-  transform: translateY(-8px);
-
-  box-shadow: var(--shadow-lg);
+.card:hover,.service-card:hover,.tech-box:hover,.feature-card:hover,.contact-card:hover,.info-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-md);
 }
-
-/* Glass */
-
-.glass {
-  background: rgba(255, 255, 255, 0.15);
-
-  backdrop-filter: var(--blur);
-
-  border: 1px solid rgba(255, 255, 255, 0.2);
+input,textarea {
+  background: var(--bg-dark);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 12px;
 }
-
-/* Grid */
-
-.grid {
-  display: grid;
-
-  gap: 30px;
-}
-
-/* Flex */
-
-.flex {
-  display: flex;
-
-  align-items: center;
-}
-
-/* Hide */
-
-.hidden {
-  display: none;
-}
-
-/* ==========================================
-   THEME TRANSITION
-========================================== */
-
-html {
-  scroll-behavior: smooth;
-}
-
-body,
-section,
-div,
-header,
-footer,
-nav,
-button,
-input,
-textarea,
-a {
-  transition:
-    background-color 0.3s ease,
-    color 0.3s ease,
-    border-color 0.3s ease,
-    box-shadow 0.3s ease;
+input:focus,textarea:focus { outline: 1px solid var(--primary); border-color: var(--primary); }
+::selection { background: var(--primary); color: #fff; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) {
+  *,*::before,*::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; }
 }
