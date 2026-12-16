@@ -70,3 +70,44 @@ input:focus,textarea:focus { outline: 1px solid var(--primary); border-color: va
 @media (prefers-reduced-motion: reduce) {
   *,*::before,*::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; }
 }
+/* Cross-section dark neumorphic portfolio polish */
+.about,.services,.technology,.contact { background:var(--bg) !important; }
+.about-heading { text-align:left; margin-bottom:34px; }
+.about-heading .section-title { margin-left:0; }
+.about-accent { color:var(--primary-light); }
+.about-container { gap:clamp(35px,6vw,80px); }
+.about-profile-card { min-height:380px; flex-direction:column; align-items:center; justify-content:center; border:1px solid var(--border); border-radius:28px; background:radial-gradient(circle at 50% 25%,rgba(139,124,255,.18),transparent 38%),var(--bg-light); box-shadow:var(--shadow-lg); }
+.about-profile-card .profile-monogram { width:150px;height:150px;display:grid;place-items:center;border-radius:42px;background:var(--bg-light);box-shadow:inset 7px 7px 16px rgba(0,0,0,.35),inset -6px -6px 14px rgba(255,255,255,.035);font:700 5rem "Space Grotesk",sans-serif;color:var(--text); }
+.profile-monogram span { color:var(--accent); }
+.about-profile-card p { margin:25px 0 2px;color:var(--accent);font-size:10px;letter-spacing:.2em;font-weight:700; }
+.about-profile-card h3 { font-size:2rem;margin:0; }
+.about-profile-card>span { color:var(--text-gray);font-size:.9rem; }
+.about-features { grid-template-columns:repeat(2,minmax(0,1fr)); }
+.feature-card { align-items:flex-start; }
+.feature-card i,.service-icon,.tech-icon,.contact-title i,.info-icon { background:var(--bg-light);color:var(--primary-light);box-shadow:var(--shadow-sm); }
+.service-icon,.tech-icon,.contact-title i,.info-icon { border:1px solid var(--border); }
+.services-grid { grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:42px; }
+.service-card { padding:28px; }
+.service-card p { color:var(--text-light); }
+.service-btn { display:inline-flex;align-items:center;gap:8px;margin-top:auto;color:var(--primary-light);font-weight:700; }
+.service-btn:hover { color:var(--accent); }
+.technology-grid { grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:42px; }
+.tech-box { padding:27px; }
+.tech-icon { background:var(--bg-light); }
+.tech-list span { background:var(--bg-dark);border:1px solid var(--border);color:var(--text-light)!important; }
+.contact-wrapper { margin-top:42px;gap:22px; }
+.contact-card,.info-card { background:var(--bg-light); }
+.contact-card input,.contact-card textarea { background:var(--bg-dark);border-color:var(--border); }
+.contact-info-grid { gap:18px;margin-top:42px; }
+.info-card { padding:24px; }
+.info-card .status { background:rgba(77,224,193,.12);color:var(--accent); }
+.footer { background:#0b0e16 !important;border-top:1px solid var(--border); }
+.footer-column p,.footer-column li,.footer-column a,.footer-links a { color:var(--text-light); }
+.footer-column a:hover,.footer-links a:hover { color:var(--accent); }
+.footer-map { filter:grayscale(1) contrast(.85);opacity:.75; }
+.section-tag { background:transparent !important;border-radius:0 !important;padding:0 !important;text-align:inherit !important;margin-bottom:0 !important;width:auto !important; }
+@media(max-width:768px) {
+  .about-heading { text-align:center; }
+  .about-features,.services-grid,.technology-grid { grid-template-columns:1fr; }
+  .about-profile-card { min-height:300px; }
+}
